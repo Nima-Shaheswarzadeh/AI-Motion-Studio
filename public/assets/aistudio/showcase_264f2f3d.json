@@ -1,0 +1,169 @@
+{
+  "format": [
+    480,
+    480
+  ],
+  "fps": 24,
+  "style": {
+    "colors": {
+      "accent": "#77FFE2",
+      "bg_top": "#091827"
+    },
+    "fx": [
+      "glow",
+      "vignette"
+    ]
+  },
+  "scenes": [
+    {
+      "clean": true,
+      "dur": 2.5,
+      "layers": [
+        {
+          "kind": "particles",
+          "opacity": 0.32,
+          "count": 38
+        },
+        {
+          "kind": "hud",
+          "scale": 0.42,
+          "y": 0.29,
+          "angle": [
+            [
+              0,
+              -40
+            ],
+            [
+              2,
+              35
+            ]
+          ]
+        },
+        {
+          "text": "M O T I O N     /     0 1",
+          "size": 0.028,
+          "y": 0.1,
+          "color": "#77FFE2"
+        },
+        {
+          "text": "از یک ایده",
+          "size": 0.145,
+          "y": [
+            [
+              0,
+              0.65
+            ],
+            [
+              0.8,
+              0.55
+            ]
+          ],
+          "opacity": [
+            [
+              0,
+              0
+            ],
+            [
+              0.6,
+              1
+            ]
+          ]
+        },
+        {
+          "shape": "box",
+          "w": [
+            [
+              0,
+              0.001
+            ],
+            [
+              1,
+              0.35
+            ]
+          ],
+          "h": 0.006,
+          "y": 0.7
+        },
+        {
+          "text": "ONE IDEA",
+          "size": 0.04,
+          "y": 0.79,
+          "type": "type",
+          "reveal": 1.3
+        }
+      ]
+    },
+    {
+      "clean": true,
+      "dur": 2.5,
+      "transition": "sweep",
+      "fx": [],
+      "layers": [
+        {
+          "src": "assembly.mp4"
+        }
+      ]
+    },
+    {
+      "clean": true,
+      "dur": 2.5,
+      "transition": "liquid",
+      "layers": [
+        {
+          "kind": "particles",
+          "opacity": 0.32,
+          "count": 38
+        },
+        {
+          "kind": "spectrum",
+          "scale": 0.75,
+          "y": 0.26
+        },
+        {
+          "text": "تا یک جهان",
+          "size": 0.13,
+          "y": 0.62,
+          "type": "words"
+        },
+        {
+          "text": "INFINITE POSSIBILITIES",
+          "size": 0.036,
+          "y": 0.78,
+          "color": "#77FFE2"
+        }
+      ]
+    }
+  ],
+  "tracks": [
+    {
+      "sfx": "pulse",
+      "role": "music",
+      "gain": 0.2,
+      "fade_out": 0.4
+    },
+    {
+      "at": 2.2,
+      "sfx": "sweep",
+      "dur": 0.6,
+      "gain": 0.28
+    },
+    {
+      "sfx": "hit",
+      "at": 2.68,
+      "dur": 0.7,
+      "gain": 0.45
+    },
+    {
+      "sfx": "sweep",
+      "at": 4.8,
+      "dur": 0.72,
+      "gain": 0.26
+    },
+    {
+      "sfx": "ui",
+      "at": 5.32,
+      "dur": 0.5,
+      "gain": 0.14
+    }
+  ]
+}

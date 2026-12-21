@@ -1,0 +1,6 @@
+{
+  "name": "AI Motion Studio",
+  "description": "استودیوی هوشمند تولید موشن‌گرافیک، انیمیشن سه‌بعدی، صداگذاری، کارگردان چندعامله و پکیج بازسازی‌شده اسکیل AI Motion Studio 3.0",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
