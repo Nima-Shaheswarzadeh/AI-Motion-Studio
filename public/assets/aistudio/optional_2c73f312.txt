@@ -1,4 +1,0 @@
-espeakng-loader
-edge-tts>=7
-PySide6-Essentials>=6.5
-imageio-ffmpeg

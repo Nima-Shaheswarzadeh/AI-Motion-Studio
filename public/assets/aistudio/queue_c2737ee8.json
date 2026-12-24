@@ -1,1 +1,0 @@
-[{"src":"pulse.json","out":"build/square.mp4","options":{"preview":true}},{"src":"pulse.json","out":"build/story.mp4","options":{"size":[360,640],"fps":30}},{"src":"dialogue.json","out":"build/voice.wav"}]
